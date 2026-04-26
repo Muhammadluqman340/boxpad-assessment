@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Initialize Next.js Project",
+			"type": "shell",
+			"command": "cd d:\\New\\ folder\\boxpad && npm run dev",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
